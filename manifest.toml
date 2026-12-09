@@ -7,7 +7,7 @@ name = "Syncthing"
 description.en = "Continuous file synchronization program"
 description.fr = "Programme de synchronisation de fichiers en continu"
 
-version = "2.1.7~ynh1"
+version = "2.2.0~ynh1"
 
 maintainers = ["txmrl", "yalh76"]
 
@@ -18,7 +18,7 @@ userdoc = "https://docs.syncthing.net"
 code = "https://github.com/syncthing/syncthing"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
@@ -47,14 +47,14 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    arm64.url = "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-arm64-v2.1.7.tar.gz"
-    arm64.sha256 = "48e456690cd2b97e7d26b02b5ac35f62a3b36172267b144cfeaf02c993ab955c"
-    amd64.url = "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-amd64-v2.1.7.tar.gz"
-    amd64.sha256 = "2edc416e7ed136b7c858ed5f3f02a3b8316589605e54c380228ceea7acbf0142"
-    armhf.url = "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-arm-v2.1.7.tar.gz"
-    armhf.sha256 = "d8b59029e25992bc0d280fccc5626e5dca743b285fca1a36db1148fcf871b639"
-    i386.url = "https://github.com/syncthing/syncthing/releases/download/v2.1.7/syncthing-linux-386-v2.1.7.tar.gz"
-    i386.sha256 = "3cbee24e509011d19859a2147f641b6cfff6e63e23ad3c30a410ea79f9322bac"
+    arm64.url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz"
+    arm64.sha256 = "b318c3e4952685cc339587a5039a704e5f6c74fe39dd734b5623306f83ae4a36"
+    amd64.url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-amd64-v2.2.0.tar.gz"
+    amd64.sha256 = "7482a95771c7ac7adf1b59dd1c471ca11ab54387c35557a209d09a7b363dcda4"
+    armhf.url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm-v2.2.0.tar.gz"
+    armhf.sha256 = "0a847131e3e4f7667c4b4850c92efd89956252173e6b10a8c214cd1fbf5a02aa"
+    i386.url = "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-386-v2.2.0.tar.gz"
+    i386.sha256 = "730db9d91715ffe7248b71f37edf2c7db500e20ca04c272e5a7359a44d1ef8ee"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.arm64 = "syncthing-linux-arm64-.*.tar.gz"
